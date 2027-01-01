@@ -5,15 +5,15 @@
     </p>
 
     <h1 class="mt-4 text-6xl font-bold">
-        <?= htmlspecialchars($name) ?>
+        <?= htmlspecialchars($site['name']) ?>
     </h1>
 
     <h2 class="mt-4 text-2xl text-slate-400">
-        Full Stack Developer
+        <?= htmlspecialchars($site['role']) ?>
     </h2>
 
     <p class="mt-6 max-w-xl text-slate-400">
-        I build scalable and maintainable web applications.
+        <?= htmlspecialchars($site['intro']) ?>
     </p>
 
     <a href="/about"

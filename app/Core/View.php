@@ -10,6 +10,8 @@ class View
     ): void {
         $basePath = dirname(__DIR__, 2);
 
+        $site = require $basePath . '/config/site.php';
+
         extract($data, EXTR_SKIP);
 
         ob_start();
