@@ -10,7 +10,6 @@ class HomeController
     {
         View::render('pages/home', [
             'title' => 'Home',
-            'name' => 'Your Name'
         ]);
     }
 
@@ -18,6 +17,20 @@ class HomeController
     {
         View::render('pages/about', [
             'title' => 'About Me'
+        ]);
+    }
+
+    public function projects(): void 
+    {
+        View::render('pages/projects', [
+            'title' => 'Project'
+        ]);
+    }
+
+    public function contacts(): void
+    {
+        View::render('pages/contacts', [
+            'title' => 'Contacts'
         ]);
     }
 }
